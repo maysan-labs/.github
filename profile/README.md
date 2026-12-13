@@ -43,7 +43,6 @@
 
 ## How we work
 
-- Every change goes through a pull request and review before it reaches the main branch.
 - Commits written by AI agents are labelled, following our [agent attribution standard](https://github.com/maysan-labs/.github/blob/master/AGENT-ATTRIBUTION.md).
 - Client work stays in private repositories, and we do not name clients in public.
 
